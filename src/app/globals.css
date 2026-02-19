@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 97%; /* #F9F7F3 */
+    --foreground: 0 0% 17%; /* #2B2B2B */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 17%;
+    --primary: 42 54% 54%; /* #C8A24D Soft Matte Gold */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 34 32% 85%; /* #E8DCCB Soft Beige */
+    --secondary-foreground: 0 0% 17%;
+    --muted: 34 10% 90%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 42 54% 54%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 34 20% 88%;
+    --input: 34 20% 88%;
+    --ring: 42 54% 54%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    scroll-behavior: smooth;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline tracking-wider;
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.08); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s infinite ease-in-out;
+}
+
+.luxury-underline {
+  position: relative;
+}
+
+.luxury-underline::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  bottom: -4px;
+  left: 0;
+  background-color: hsl(var(--primary));
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.3s ease-out;
+}
+
+.luxury-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+.active-nav::after {
+  transform: scaleX(1);
+}
+
+.glass-nav {
+  background: rgba(249, 247, 243, 0.8);
+  backdrop-filter: blur(10px);
+}

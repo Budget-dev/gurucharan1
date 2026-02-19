@@ -1,0 +1,70 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-interior",
+      "description": "Luxury living room with modern furniture",
+      "imageUrl": "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsdXh1cnklMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzExNjc0NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury interior"
+    },
+    {
+      "id": "about-interior",
+      "description": "Designer at work in a premium office",
+      "imageUrl": "https://images.unsplash.com/photo-1571624436279-b272aff752b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpbnRlcmlvciUyMGRlc2lnbiUyMG9mZmljZXxlbnwwfHx8fDE3NzEyMTk4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "interior design office"
+    },
+    {
+      "id": "portfolio-1",
+      "description": "Luxury Villa Transformation in Whitefield",
+      "imageUrl": "https://i.ibb.co/1f3tmXNC/Whats-App-Image-2026-02-13-at-7-04-08-PM-1.jpg",
+      "imageHint": "luxury residential"
+    },
+    {
+      "id": "portfolio-2",
+      "description": "Premium High-Gloss Modular Kitchen",
+      "imageUrl": "https://i.ibb.co/S7XYXHb7/Whats-App-Image-2026-02-13-at-7-04-07-PM-1.jpg",
+      "imageHint": "modular kitchen"
+    },
+    {
+      "id": "portfolio-3",
+      "description": "Designer Master Bedroom Suite",
+      "imageUrl": "https://i.ibb.co/zTr5rVN1/Whats-App-Image-2026-02-13-at-7-06-22-PM-1.jpg",
+      "imageHint": "master bedroom"
+    },
+    {
+      "id": "portfolio-4",
+      "description": "Bespoke Corporate Studio Interior",
+      "imageUrl": "https://i.ibb.co/8g03vV9n/Whats-App-Image-2026-02-13-at-7-06-21-PM-1.jpg",
+      "imageHint": "office interior"
+    },
+    {
+      "id": "portfolio-bedroom-new",
+      "description": "Premium Modern Bedroom with Custom Woodwork",
+      "imageUrl": "https://i.ibb.co/k6GvYcY3/Whats-App-Image-2026-02-13-at-7-04-16-PM.jpg",
+      "imageHint": "luxury bedroom"
+    },
+    {
+      "id": "service-kitchen",
+      "description": "Modern modular kitchen",
+      "imageUrl": "https://i.ibb.co/S7XYXHb7/Whats-App-Image-2026-02-13-at-7-04-07-PM-1.jpg",
+      "imageHint": "modular kitchen"
+    },
+    {
+      "id": "service-living",
+      "description": "Elegant living space",
+      "imageUrl": "https://i.ibb.co/1f3tmXNC/Whats-App-Image-2026-02-13-at-7-04-08-PM-1.jpg",
+      "imageHint": "living room design"
+    },
+    {
+      "id": "service-wardrobe",
+      "description": "Premium walk-in wardrobe",
+      "imageUrl": "https://images.unsplash.com/photo-1603798125914-7b5d27789248?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjB3YXJkcm9iZXxlbnwwfHx8fDE3NzEyMTk4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury wardrobe"
+    },
+    {
+      "id": "service-bedroom",
+      "description": "Luxury master bedroom",
+      "imageUrl": "https://i.ibb.co/k6GvYcY3/Whats-App-Image-2026-02-13-at-7-04-16-PM.jpg",
+      "imageHint": "master bedroom"
+    }
+  ]
+}
